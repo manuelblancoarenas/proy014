@@ -1,6 +1,6 @@
 package es.cic.curso25.proy014.controller;
 
-public class IdMultaNoNuloException extends RuntimeException{
+public class IdMultaNoNuloException extends RuntimeException {
 
     public IdMultaNoNuloException() {
 
